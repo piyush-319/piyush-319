@@ -1,6 +1,10 @@
 <!-- PROFILE BANNER -->
 <div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Animated profile banner - Piyush Bandre" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-ascii-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile-ascii-light.svg">
+  <img src="profile-ascii-dark.svg" width="100%" alt="Piyush Bandre ASCII Profile Banner">
+</picture>
 </div>
 
 <div align="center">
