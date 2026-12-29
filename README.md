@@ -12,7 +12,6 @@ Building practical projects and learning cloud-native technologies through hands
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyush-bandre-850349430/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:piyushbandre85@gmail.com) 
 
- <div align="center">
 ---
 
 ## 👨‍💻 About Me
