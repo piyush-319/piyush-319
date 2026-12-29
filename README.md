@@ -68,9 +68,9 @@ An in-progress telecom network monitoring and DevOps platform using React, FastA
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=piyush-319&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=piyush-319&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=piyush-319&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=piyush-319&layout=compact&theme=tokyonight&hide_border=true)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=piyush-319&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
@@ -80,7 +80,7 @@ An in-progress telecom network monitoring and DevOps platform using React, FastA
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=piyush-319&theme=tokyonight&no-frame=true&row=1&column=6)
+![Trophies](https://github-profile-trophy-liard-delta.vercel.app/?username=piyush-319&theme=tokyonight&no-frame=true&row=1&column=6)
 
 </div>
 
