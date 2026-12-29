@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111d"/><stop offset="1" stop-color="#101b2b"/></linearGradient>
+ <linearGradient id="scan" x2="0" y2="1"><stop stop-color="#5df5cf" stop-opacity="0"/><stop offset=".5" stop-color="#5df5cf" stop-opacity=".5"/><stop offset="1" stop-color="#5df5cf" stop-opacity="0"/></linearGradient>
+ <filter id="tone"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope=".65" intercept=".05"/><feFuncG type="linear" slope="1.2" intercept=".03"/><feFuncB type="linear" slope="1.15" intercept=".08"/></feComponentTransfer></filter>
+ <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.15" fill="#6dffdc" opacity=".62"/></pattern>
+ <clipPath id="portrait"><rect x="52" y="28" width="370" height="380" rx="18"/></clipPath>
+</defs>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.flow{stroke-dasharray:24 15;animation:dash 5s linear infinite}.scanline{animation:scan 4s linear infinite}.blink{animation:blink 1s steps(2,end) infinite}.pulse{animation:pulse 2.5s ease-in-out infinite}
+@keyframes dash{to{stroke-dashoffset:-156}}@keyframes scan{from{transform:translateY(-30px)}to{transform:translateY(410px)}}@keyframes blink{50%{opacity:0}}@keyframes pulse{50%{opacity:.3}}
+</style>
+<rect width="1000" height="440" rx="22" fill="url(#bg)"/><rect x="9" y="9" width="982" height="422" rx="20" fill="none" stroke="#29495a"/><rect x="10" y="10" width="980" height="420" rx="19" fill="none" stroke="#5df5cf" stroke-width="1.5" opacity=".8" class="flow"/>
+<g clip-path="url(#portrait)"><rect x="52" y="28" width="370" height="380" fill="#0a1925"/><image href="https://github.com/user-attachments/assets/c1102fa6-458c-4fed-aa41-de6a86de0024" x="52" y="28" width="370" height="380" preserveAspectRatio="xMidYMid slice" filter="url(#tone)"/><rect x="52" y="28" width="370" height="380" fill="#061b20" opacity=".26"/><rect x="52" y="28" width="370" height="380" fill="url(#dots)" opacity=".8"/><rect x="52" y="28" width="370" height="380" fill="url(#scan)" class="scanline"/><path d="M52 115H422M52 300H422" stroke="#5df5cf" opacity=".22" stroke-dasharray="3 7"/></g>
+<rect x="52" y="28" width="370" height="380" rx="18" fill="none" stroke="#5df5cf" opacity=".8"/>
+<text x="65" y="424" class="m" font-size="10" fill="#5df5cf" letter-spacing="2">VISUAL.MAP // SUBJECT DETECTED</text>
+<text x="468" y="78" class="m" font-size="13" fill="#5df5cf" letter-spacing="3">HELLO_WORLD / PROFILE.SYS</text>
+<text x="464" y="145" font-family="Arial,sans-serif" font-size="43" font-weight="700" fill="#effaf8">PIYUSH BANDRE</text>
+<text x="468" y="184" class="m" font-size="17" fill="#7cf5d6">CLOUD &amp; DEVOPS ENTHUSIAST</text><path d="M468 207H930" stroke="#29495a"/>
+<g class="m" font-size="15" fill="#c1d5dc"><text x="468" y="247"><tspan fill="#5df5cf">01</tspan><tspan dx="14">LOCATION</tspan><tspan dx="20" fill="#effaf8">Nagpur, Maharashtra, India</tspan></text><text x="468" y="287"><tspan fill="#5df5cf">02</tspan><tspan dx="14">FOCUS</tspan><tspan dx="42" fill="#effaf8">Kubernetes · AWS · Automation</tspan></text><text x="468" y="327"><tspan fill="#5df5cf">03</tspan><tspan dx="14">BUILDING</tspan><tspan dx="17" fill="#effaf8">Cloud-native projects &amp; CI/CD</tspan></text></g>
+<g class="m" font-size="11" fill="#79a9b3"><text x="468" y="376">[ AWS ] [ DOCKER ] [ KUBERNETES ] [ HELM ]</text><text x="468" y="401">[ LINUX ] [ PROMETHEUS ] [ GRAFANA ]</text></g>
+<circle cx="940" cy="76" r="4" fill="#5df5cf" class="pulse"/><text x="910" y="99" class="m" font-size="9" fill="#5df5cf">ONLINE</text><text x="468" y="425" class="m" font-size="10" fill="#4f7e8d">SYSTEM STATUS: LEARNING / BUILDING / IMPROVING</text>
+</svg>
