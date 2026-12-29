@@ -1,16 +1,17 @@
-# Hi, I'm Piyush Bandre 👋
+<!-- PROFILE BANNER -->
+<div align="center">
+  <img src="assets/profile-banner.svg" width="100%" alt="Animated profile banner - Piyush Bandre" />
+</div>
 
-### Cloud & DevOps Enthusiast | Kubernetes | AWS | Automation
+<div align="center">
 
-Building practical projects and learning cloud-native technologies through hands-on experience.
+### Cloud & DevOps Enthusiast · Kubernetes · AWS · Automation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/piyush-bandre-850349430/)
 [![GitHub](https://img.shields.io/badge/GitHub-piyush--319-181717?style=for-the-badge&logo=github)](https://github.com/piyush-319)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:piyushbandre85@gmail.com)
 
 </div>
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyush-bandre-850349430/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:piyushbandre85@gmail.com) 
 
 ---
 
@@ -18,22 +19,30 @@ Building practical projects and learning cloud-native technologies through hands
 
 - 🎓 B.Tech in Electronics & Telecommunication Engineering (2026).
 - ☁️ Focused on Cloud Computing and DevOps.
-- 🚀 Building and deploying applications using Docker and Kubernetes.
-- 📊 Exploring monitoring, automation and CI/CD pipelines.
-- 📚 Continuously improving through practical projects and labs.
+- 🚀 Building and deploying applications with Docker, Kubernetes and AWS.
+- ⚙️ Practicing CI/CD, infrastructure automation and cloud-native workflows.
+- 📊 Exploring observability with Prometheus, Grafana and Alertmanager.
+
+## 🎯 Current Focus
+
+- Kubernetes operations, Helm deployments and cluster networking.
+- AWS infrastructure and Linux administration.
+- GitHub Actions pipelines and container workflows.
+- Monitoring, alerting and application reliability.
 
 ## 🛠️ Tech Stack
 
-**Cloud & Infrastructure**
+**Cloud, Containers & Orchestration**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![K3s](https://img.shields.io/badge/K3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+
+**Linux, CI/CD & Observability**
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**CI/CD & Monitoring**
-
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
@@ -49,20 +58,22 @@ Building practical projects and learning cloud-native technologies through hands
 
 ## 🚀 Featured Projects
 
-### ☸️ [KubeOps – Kubernetes & DevOps Lab](https://github.com/piyush-319/KubeOps-Kubernetes-Lab)
+### ☸️ [KubeOps — Kubernetes & DevOps Lab](https://github.com/piyush-319/KubeOps-Kubernetes-Lab)
 
-- Kubernetes cluster deployment using AWS and K3s.
+Hands-on Kubernetes lab running on AWS with K3s.
+
+- Deployments, Services, Ingress, StatefulSets and workload controllers.
 - Helm, HPA, RBAC and NetworkPolicies.
-- Prometheus, Grafana and Alertmanager monitoring.
-- Telegram alerts and GitHub Actions CI.
+- Prometheus, Grafana, Alertmanager and Blackbox monitoring.
+- Telegram alerting and GitHub Actions CI.
 
 ### ☁️ [EduCloud](https://github.com/piyush-319/EduCloud)
 
-Cloud-focused application project. Explore the repository for its implementation and technologies.
+Cloud-focused application project. See the repository for implementation details.
 
-### 📡 [SignalSentry – Network Monitoring Platform](https://github.com/piyush-319/SignalSentry)
+### 📡 [SignalSentry — Network Monitoring Platform](https://github.com/piyush-319/SignalSentry)
 
-An in-progress telecom network monitoring and DevOps platform using React, FastAPI and PostgreSQL.
+**In progress:** telecom network monitoring and DevOps platform built with React, FastAPI and PostgreSQL.
 
 ## 📊 GitHub Statistics
 
@@ -76,19 +87,18 @@ An in-progress telecom network monitoring and DevOps platform using React, FastA
 
 </div>
 
-## 🏆 GitHub Trophies
+## 🤝 Connect
 
-<div align="center">
-
-![Trophies](https://gitshine.com/trophy?username=piyush-319&theme=tokyonight&no-frame=true&row=1&column=6)
-
-</div>
+- 📍 Nagpur, Maharashtra, India
+- 💼 [LinkedIn](https://www.linkedin.com/in/piyush-bandre-850349430/)
+- 💻 [GitHub](https://github.com/piyush-319)
+- ✉️ [Email](mailto:piyushbandre85@gmail.com)
 
 ---
 
 <div align="center">
 
-**Thanks for visiting my profile! ⭐**
+**Build · Automate · Monitor · Improve**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=piyush-319&label=Profile%20Views&color=0e75b6&style=flat)
 
