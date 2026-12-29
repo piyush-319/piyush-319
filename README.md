@@ -80,7 +80,7 @@ An in-progress telecom network monitoring and DevOps platform using React, FastA
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy-liard-delta.vercel.app/?username=piyush-319&theme=tokyonight&no-frame=true&row=1&column=6)
+![Trophies](https://gitshine.com/trophy?username=piyush-319&theme=tokyonight&no-frame=true&row=1&column=6)
 
 </div>
 
